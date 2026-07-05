@@ -2,7 +2,7 @@
 
 **AI Workflow Architect & Python Developer** based in Sofia, Bulgaria — open to remote work.
 
-I build intelligent automation pipelines, REST APIs, and multi-platform integrations. Published on [PyPI](https://pypi.org/project/drf-to-ninja/), proficient in n8n, LangChain, Django Ninja, and AI-assisted development workflows.
+I build intelligent automation pipelines, REST APIs, and multi-platform integrations. Published on [PyPI](https://pypi.org/project/drf-to-ninja/), [n8n Certified Professional](https://credentials.learn.n8n.io/credentials/99ca22caa57f40369825238e92fb76ae/), proficient in n8n, LangChain, Django Ninja, and AI-assisted development workflows.
 
 ---
 
