@@ -1,12 +1,16 @@
 # Hey, I'm Aristotelis 👋
 
-**Python Developer** based in Thessaloniki, Greece — open to remote work.
+**AI Workflow Architect & Python Developer** based in Sofia, Bulgaria — open to remote work.
 
-I build and ship open-source developer tools, REST APIs, and IoT systems. Published on [PyPI](https://pypi.org/project/drf-to-ninja/), proficient in Django, Django Ninja, and AI-assisted development workflows.
+I build intelligent automation pipelines, REST APIs, and multi-platform integrations. Published on [PyPI](https://pypi.org/project/drf-to-ninja/), proficient in n8n, LangChain, Django Ninja, and AI-assisted development workflows.
 
 ---
 
 ### Highlights
+
+🤖 **TalentOS — AI Recruitment Pipeline** — Autonomous HR platform using Google Gemini, n8n, Discord, and Django Ninja. Explainable AI scoring, blind hiring, cross-job intelligence, and multi-modal video screening. Published on n8n.
+
+⚡ **[n8n Zero Export — Solar IoT Nodes](https://github.com/lektronik/n8n-nodes-zero-export)** — Custom n8n community nodes (TypeScript/npm) for Shelly meters and OpenDTU inverters, deployed on Raspberry Pi 3 for real-time solar energy control.
 
 🔧 **[DRF to Django Ninja Compiler](https://github.com/lektronik/drf-to-ninja-compiler)** — AST-based CLI that auto-converts DRF code into Django Ninja. Published on PyPI, 47 tests, full CI/CD.
 
@@ -23,21 +27,20 @@ I build and ship open-source developer tools, REST APIs, and IoT systems. Publis
 ### Tech Stack
 
 ```
-Backend     Python · Django · Django Ninja · DRF · REST APIs · PostgreSQL
-DevOps      Docker · GitHub Actions · Linux · CI/CD · PyPI
+Backend     Python · Django · Django Ninja · FastAPI · REST APIs · PostgreSQL
+Automation  n8n · LangGraph · LangChain · AI Agents · Webhooks · ETL
+Frontend    Next.js · TypeScript · Tailwind CSS
+DevOps      Docker · GitHub Actions · Linux · CI/CD · PyPI · npm
 IoT         ESP32 · Raspberry Pi · MQTT · InfluxDB · Grafana
-AI          LangGraph · Prompt Engineering · AI-Assisted Workflows
 ```
 
 ---
 
-### Currently Exploring
+### Currently Building
 
-- AI-assisted development & LLM tooling
-- n8n workflow automation
-- AWS cloud infrastructure
-- Kubernetes & container orchestration
-- System design & distributed architectures
+- n8n community nodes for solar IoT (TypeScript/npm)
+- TalentOS v4.0 — Full-stack AI recruitment SaaS (Django Ninja + Next.js)
+- AI-powered workflow automation consulting
 
 ---
 
